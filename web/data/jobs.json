@@ -1,0 +1,51 @@
+{
+  "updated": "2026-08-18T19:26:13.916588+00:00",
+  "count": 5,
+  "jobs": [
+    {
+      "id": "workday:crowdstrike:/a",
+      "company": "CrowdStrike",
+      "title": "Intern - Threat Intelligence Analyst (Summer 2027)",
+      "location": "Austin, TX",
+      "url": "https://crowdstrike.wd5.myworkdayjobs.com/en-US/crowdstrikecareers/a",
+      "sponsorship": "unknown",
+      "is_new": false
+    },
+    {
+      "id": "greenhouse:okta:b",
+      "company": "Okta",
+      "title": "Security Engineer Intern (Summer 2027)",
+      "location": "San Jose, CA",
+      "url": "https://boards.greenhouse.io/okta/b",
+      "sponsorship": "unknown",
+      "is_new": false
+    },
+    {
+      "id": "lever:netflix:c",
+      "company": "Netflix",
+      "title": "Application Security Intern - Summer 2027",
+      "location": "Los Gatos, CA",
+      "url": "https://jobs.lever.co/netflix/c",
+      "sponsorship": "sponsors",
+      "is_new": true
+    },
+    {
+      "id": "greenhouse:db:d",
+      "company": "Databricks",
+      "title": "SOC Analyst Intern (Summer 2027) - US Citizenship required",
+      "location": "Remote",
+      "url": "https://boards.greenhouse.io/databricks/d",
+      "sponsorship": "none",
+      "is_new": false
+    },
+    {
+      "id": "ashby:ramp:e",
+      "company": "Ramp",
+      "title": "Penetration Testing Intern, Summer 2027",
+      "location": "New York, NY",
+      "url": "https://jobs.ashbyhq.com/ramp/e",
+      "sponsorship": "unknown",
+      "is_new": true
+    }
+  ]
+}
